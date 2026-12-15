@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "Paper Plane Dash",
+  "short_name": "Paper Plane",
+  "description": "A hand-drawn arcade game: hold to lift a paper plane, let go to glide between crayon buildings, girders, birds and wind gusts.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "portrait",
+  "background_color": "#c89f72",
+  "theme_color": "#c89f72",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
